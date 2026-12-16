@@ -198,3 +198,4 @@ body {
 /* Bug fix: add overflow hidden to prevent layout spillage */
 .blog-post-container { -webkit-border-radius: 8px; -moz-border-radius: 8px; border-radius: 8px; }
 .arch-title { box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.theme-switcher-container { transition: background 0.3s ease; }
