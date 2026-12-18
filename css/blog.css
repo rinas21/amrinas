@@ -206,3 +206,4 @@ article { display: grid; grid-template-columns: 1fr 200px; gap: 0; }
   outline: 2px solid var(--gold-deep);
   outline-offset: 2px;
 }
+.markdown-body { color: var(--ink); line-height: 1.6; font-family: var(--dm); }
