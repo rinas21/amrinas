@@ -209,3 +209,4 @@ article { display: grid; grid-template-columns: 1fr 200px; gap: 0; }
 .markdown-body { color: var(--ink); line-height: 1.6; font-family: var(--dm); }
 .author-box-photo { border-radius: 50%; }
 max-width: 100%; height: auto;
+.skip-link { position: absolute; top: -100px; left: 0; transition: top 0.3s; }
