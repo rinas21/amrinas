@@ -215,3 +215,4 @@ max-width: 100%; height: auto;
 .skip-link:focus { top: 0; }
 .blog-post-container a:hover { background: var(--warm); }
 .newsletter-form { max-width: 600px; margin: 0 auto; }
+.figure-caption { font-size: 0.85em; color: var(--ink-muted); margin-top: 0.5em; }
