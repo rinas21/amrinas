@@ -214,3 +214,4 @@ max-width: 100%; height: auto;
 .author-box-photo { border: 2px solid var(--gold-deep); }
 .skip-link:focus { top: 0; }
 .blog-post-container a:hover { background: var(--warm); }
+.newsletter-form { max-width: 600px; margin: 0 auto; }
