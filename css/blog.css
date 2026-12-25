@@ -218,3 +218,4 @@ max-width: 100%; height: auto;
 .figure-caption { font-size: 0.85em; color: var(--ink-muted); margin-top: 0.5em; }
 .markdown-body p { margin-bottom: 1.5em; }
 .badge { display: inline-block; padding: 0.25em 0.4em; font-size: 0.75em; font-weight: 700; color: var(--ink); background: var(--gold-light); border-radius: 4px; }
+.theme-btn.active { color: var(--cream); }
