@@ -219,3 +219,4 @@ max-width: 100%; height: auto;
 .markdown-body p { margin-bottom: 1.5em; }
 .badge { display: inline-block; padding: 0.25em 0.4em; font-size: 0.75em; font-weight: 700; color: var(--ink); background: var(--gold-light); border-radius: 4px; }
 .theme-btn.active { color: var(--cream); }
+@media print { .theme-switcher-container, .skip-link, nav { display: none; } .blog-post-container { page-break-inside: avoid; } }
